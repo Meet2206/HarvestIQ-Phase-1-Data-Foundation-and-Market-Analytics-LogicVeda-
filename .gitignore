@@ -1,0 +1,24 @@
+# Python environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Testing and tooling
+.pytest_cache/
+.mypy_cache/
+
+# macOS
+.DS_Store
+
+# Personal documents
+LogicVeda-Offer-LVTRjFKF.pdf
+LogicVeda-Receipt-LVTRjFKF.pdf
+LogicVeda_Annexure_A.pdf
+Offer_Letter.pdf
