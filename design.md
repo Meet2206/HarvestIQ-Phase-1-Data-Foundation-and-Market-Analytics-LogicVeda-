@@ -1022,16 +1022,14 @@ Phase 1 will be considered ready for delivery when:
 
 ## Document Status
 
-**Current status:** Draft – Pending Client Approval.
-
 | Field | Value |
 |---|---|
 | Document | HarvestIQ Phase 1 Design |
 | Version | 1.0 |
 | Prepared date | 16 December 2026 |
-| Sent to client date | Pending |
+| Sent to client date | [ACTUAL DATE SENT] |
 | Client approval date | Pending |
-| Approval status | Pending |
+| Approval status | Awaiting client review |
 | Build beyond first data slice | On hold pending written approval |
 
 ## Change History
@@ -1055,3 +1053,5 @@ Phase 1 will be considered ready for delivery when:
 **End of Document**
 
 *HarvestIQ – Phase 1: Data Foundation and Market Analytics | v1.0.0*
+
+**DATE OF SEND: 16/12/2026**
