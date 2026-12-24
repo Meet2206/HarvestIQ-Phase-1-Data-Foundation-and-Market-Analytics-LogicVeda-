@@ -1,0 +1,65 @@
+{
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "path": "KFA_tomato_trades_Dec25_Nov26/KFA_trades_2025_12.csv",
+      "sha256": "766b3c88e07fd08d91ad4f51749fe60d85cd5dcf5222bf39a0eec0bbe98909da",
+      "size_bytes": 50939
+    },
+    {
+      "path": "KFA_tomato_trades_Dec25_Nov26/KFA_trades_2026_01.csv",
+      "sha256": "9e2abd5834406b9aba5bec9f73bd37cec515ae33f7253f36941e6e8787861024",
+      "size_bytes": 49881
+    },
+    {
+      "path": "KFA_tomato_trades_Dec25_Nov26/KFA_trades_2026_02.csv",
+      "sha256": "84c506ca59f6a7f2cd25531890540257550bb03c574e6771884a7b3af3ff4e53",
+      "size_bytes": 49959
+    },
+    {
+      "path": "KFA_tomato_trades_Dec25_Nov26/KFA_trades_2026_03.csv",
+      "sha256": "02479f1f906373ca7b9abd1697a3f3075cdf4a314dce60f174d7b750e959cfb3",
+      "size_bytes": 48091
+    },
+    {
+      "path": "KFA_tomato_trades_Dec25_Nov26/KFA_trades_2026_04.csv",
+      "sha256": "f4e6a924c03f1f2c89dd3bc094ad1466d2403c432b963caeac073957b3e7bd0b",
+      "size_bytes": 53365
+    },
+    {
+      "path": "KFA_tomato_trades_Dec25_Nov26/KFA_trades_2026_05.csv",
+      "sha256": "31c3149a751305b6708c8a4a6975338418733efa43bcaeee9eec1da921aaaf0a",
+      "size_bytes": 68440
+    },
+    {
+      "path": "KFA_tomato_trades_Dec25_Nov26/KFA_trades_2026_06.csv",
+      "sha256": "f6d42efd104cb9585f33fc05889837c10fc3e33ac547b84f2884c7b2dea00b38",
+      "size_bytes": 79014
+    },
+    {
+      "path": "KFA_tomato_trades_Dec25_Nov26/KFA_trades_2026_07.csv",
+      "sha256": "3e6243a24aae4f788c0f6cc727de4799b24c960edd50d6598c7c4d13b93a188c",
+      "size_bytes": 87026
+    },
+    {
+      "path": "KFA_tomato_trades_Dec25_Nov26/KFA_trades_2026_08.csv",
+      "sha256": "7b90ccdb6d49fdf0e6211239d8aa26c1da134e3435575b8f70b104be3f433dd7",
+      "size_bytes": 79696
+    },
+    {
+      "path": "KFA_tomato_trades_Dec25_Nov26/KFA_trades_2026_09.csv",
+      "sha256": "f7858e2e7222e5fb74d16476f8c88a028fb0618fdef5c87cfdf344a33c2daa21",
+      "size_bytes": 86532
+    },
+    {
+      "path": "KFA_tomato_trades_Dec25_Nov26/KFA_trades_2026_10.csv",
+      "sha256": "c77edd0a5b1393fb5bd9d5e1c6e227bb1e471759353d3f36f275ea6d4277402b",
+      "size_bytes": 73982
+    },
+    {
+      "path": "KFA_tomato_trades_Dec25_Nov26/KFA_trades_2026_11.csv",
+      "sha256": "00d4325cb8484154bc5e10dc39ca2256d81f43e2f77bb957a65411fb7194ed40",
+      "size_bytes": 64866
+    }
+  ]
+}
