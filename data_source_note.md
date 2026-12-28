@@ -1,41 +1,29 @@
 # source
 
-- Source: client-provided files in `KFA_tomato_trades_Dec25_Nov26/`.
-- The folder contains 12 original monthly CSV files. These files are the only data used for this client-only slice.
-- Source URL: NOT PROVIDED in the client files; not invented.
-- No original client CSV was edited, overwritten, renamed, or combined.
-- SHA-256 manifest: `Week 3/client_transaction_checksums.json`.
-- Checksum result: `CHECKSUM_MATCH` for all 12 client files before and after the read-only verification step.
+- Official source: [data.gov.in — Variety-wise Daily Market Prices Data of Commodity](https://data.gov.in/resource/variety-wise-daily-market-prices-data-commodity).
+- The supplied Week 3 notebook identifies the dataset as `Variety-wise Daily Market Prices Data of Commodity`, sourced from data.gov.in.
+- Raw public files: 12 monthly CSV files in `Week 3/agmarknet_karnataka_raw/`, covering December 2025 through November 2026.
+- The raw files remain unchanged. Kolar-only rows are written separately to `Week 3/cleaned_kolar_apmc_tomato_Dec2025_Nov2026.csv`.
+- Public checksum manifest: `Week 3/public_data_checksums.json`.
+- Before/after checksum result: `CHECKSUM_MATCH` for all 12 original raw public files.
 
 # download date
 
-- Client-file receipt/download date: NOT PROVIDED in the client files.
-- The monthly periods represented are December 2025 through November 2026. These reporting periods are not being treated as download dates.
+- Download date: `2026-12-28`, recorded in the supplied `Week 3/03_Market_Data_Download.ipynb`.
 
 # markets and commodity
 
-- Commodity: tomato, based on the client-provided folder name and project scope.
-- Transaction date range: `2025-12-01` through `2026-11-30`.
-- Total transaction rows: 6,173.
-- All 365 calendar dates in the approved transaction range occur at least once in the supplied files.
-- Raw `MARKET` labels are preserved exactly as supplied: blank/unspecified, Azadpur, Chintamani, Direct-MT, Hosur, KOLAR, Kolar, Kolar APMC, Kolar yard, Mulbagal point, and Srinivaspur point.
-- No market-name remapping was applied.
-- Available columns: `TXN_NO`, `TXN_DATE`, `TYPE`, `PARTY_CODE`, `PARTY_NAME`, `MOBILE`, `VILLAGE`, `VARIETY`, `GRADE`, `QTY`, `UNIT`, `RATE`, `AMOUNT`, `MARKET`, `PAY_DATE`, `REMARKS`, `REJECT_PCT`, `TRUCK_NO`.
-- Public Agmarknet fields such as arrivals, minimum price, maximum price, modal price, public source URL and public download date are not present in these 12 files.
+- Commodity: Tomato.
+- State: Karnataka.
+- Market used: Kolar APMC only.
+- Approved date range: `2025-12-01` through `2026-11-30`.
+- Kolar-only cleaned table: 365 rows covering the full approved date range.
+- Public fields: `Arrival Date`, `Arrivals (Metric Tonnes)`, `Variety`, `Minimum Price (Rs./Quintal)`, `Maximum Price (Rs./Quintal)`, and `Modal Price (Rs./Quintal)`.
+- Chintamani APMC records present in the supplied combined table were excluded because this task uses Kolar APMC only.
 
 # missing days
 
-- Missing days below mean no transaction row exists for that raw `MARKET` label on that calendar date. They are not interpreted as market closures, holidays, zero arrivals, or zero prices.
-- Blank/unspecified market: 15 missing days; observed on 350 days.
-- Azadpur: 239 missing days; observed on 126 days.
-- Chintamani: 242 missing days; observed on 123 days.
-- Direct-MT: 236 missing days; observed on 129 days.
-- Hosur: 234 missing days; observed on 131 days.
-- KOLAR: 249 missing days; observed on 116 days.
-- Kolar: 240 missing days; observed on 125 days.
-- Kolar APMC: 251 missing days; observed on 114 days.
-- Kolar yard: 16 missing days; observed on 349 days.
-- Mulbagal point: 11 missing days; observed on 354 days.
-- Srinivaspur point: 12 missing days; observed on 353 days.
-- No transaction dates were added, filled, or hand-edited.
-- Agmarknet/public-market missing days are outside this client-only slice because no public-market fields are present in the supplied files.
+- Kolar APMC / Tomato: none are missing.
+- The Kolar-only table contains one observation for every calendar date from `2025-12-01` through `2026-11-30`.
+- No missing date was filled with zero, estimated, or previous-day data.
+- No original public-file value was hand-edited. All filtering was performed into a separate derived output.

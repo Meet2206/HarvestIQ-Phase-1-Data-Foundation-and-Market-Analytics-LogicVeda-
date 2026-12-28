@@ -1,0 +1,65 @@
+{
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "path": "Week 3/agmarknet_karnataka_raw/Daily_price_apr_2026.csv",
+      "sha256": "e025aa33d1399e6aa781ef474de1d2ea2bdf4e90c9de1ffc214bda7723c2f7ca",
+      "size_bytes": 25168
+    },
+    {
+      "path": "Week 3/agmarknet_karnataka_raw/Daily_price_aug_2026.csv",
+      "sha256": "da3d751ab8ab17a2fc53e71f5674bc3526f0687a697f4336fd0cf81af6c8bcab",
+      "size_bytes": 26420
+    },
+    {
+      "path": "Week 3/agmarknet_karnataka_raw/Daily_price_dec_2025.csv",
+      "sha256": "4cbf5de90d602d52fad857c610a7d9483eb9b9c324036db5667c0a49c3db22bb",
+      "size_bytes": 27292
+    },
+    {
+      "path": "Week 3/agmarknet_karnataka_raw/Daily_price_feb_2026.csv",
+      "sha256": "3b0fb27a639089e12ed9a4753dcad785fb8aabc429436b06ff90bb989c7560fd",
+      "size_bytes": 22756
+    },
+    {
+      "path": "Week 3/agmarknet_karnataka_raw/Daily_price_jan_2026.csv",
+      "sha256": "af202b9ef1c0a703693d4974ec7859f941e908db4a78e3c42ecfa4a5c71e5166",
+      "size_bytes": 25195
+    },
+    {
+      "path": "Week 3/agmarknet_karnataka_raw/Daily_price_july_2026.csv",
+      "sha256": "f54d56f12ed6d200fe4040d482232791c646100f840771d719ca3339434a5e36",
+      "size_bytes": 27083
+    },
+    {
+      "path": "Week 3/agmarknet_karnataka_raw/Daily_price_jun_2026.csv",
+      "sha256": "f2057e40fdfdc68bb8bff8fa0aff64ba11df1f0657a2516c47f9c84542cb6871",
+      "size_bytes": 26199
+    },
+    {
+      "path": "Week 3/agmarknet_karnataka_raw/Daily_price_mar_2026.csv",
+      "sha256": "7f99624e928ec23fc250417211a5ef7cb21dda6bd3e3805fc9fe85fa30c767ca",
+      "size_bytes": 24520
+    },
+    {
+      "path": "Week 3/agmarknet_karnataka_raw/Daily_price_may_2026.csv",
+      "sha256": "c2c346f9a02cac4289203a523aa7103bcc3be2338bd4a3d2b612f1a1eac24e2d",
+      "size_bytes": 25478
+    },
+    {
+      "path": "Week 3/agmarknet_karnataka_raw/Daily_price_nov_2026.csv",
+      "sha256": "49c42f04721c309601b4095e07c23a6fc3c4f9da7ae4e49f2c0c504d255ca99c",
+      "size_bytes": 28394
+    },
+    {
+      "path": "Week 3/agmarknet_karnataka_raw/Daily_price_oct_2026.csv",
+      "sha256": "57e7c4a33eeb41f564e3dc26aa8af80b8756d3fc0b2c9320cff75b9712ee6461",
+      "size_bytes": 27474
+    },
+    {
+      "path": "Week 3/agmarknet_karnataka_raw/Daily_price_sep_2026.csv",
+      "sha256": "ec0791e62118c473af78e7392a9d4cd7129d943fd4c0b9aefec3fb0a36b3c980",
+      "size_bytes": 26757
+    }
+  ]
+}
