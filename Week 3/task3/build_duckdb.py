@@ -7,9 +7,8 @@ from pathlib import Path
 import duckdb
 
 
-ROOT = Path(__file__).resolve().parents[1]
-SQL_FILE = Path(__file__).resolve().parent / "sql" / "clean_tables.sql"
-DATABASE = Path(__file__).resolve().parent / "analytics" / "harvestiq_week3.duckdb"
+SQL_FILE = Path(__file__).resolve().with_name("clean_tables.sql")
+DATABASE = Path(__file__).resolve().with_name("harvestiq_week3.duckdb")
 
 
 def main() -> None:
