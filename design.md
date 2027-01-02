@@ -1052,7 +1052,7 @@ Phase 1 will be considered ready for delivery when:
 
 ### 17.1 Purpose
 
-Task 4 maps all ten BRD measures to their corresponding result tables. The SQL implementation is maintained in `Task 4/task4_measure_results.sql`.
+Task 4 maps all ten BRD measures to their corresponding result tables. The SQL implementation is maintained in `Week 4/task 4/task4_measure_results.sql`.
 
 ### 17.2 Measure Definitions and Result Tables
 
@@ -1071,7 +1071,7 @@ Task 4 maps all ten BRD measures to their corresponding result tables. The SQL i
 
 ### 17.3 SQL Implementation
 
-**SQL filename:** `Task 4/task4_measure_results.sql`
+**SQL filename:** `Week 4/task 4/task4_measure_results.sql`
 
 **Output database:** `harvestiq_task4_results.duckdb`
 
@@ -1081,7 +1081,7 @@ The SQL creates one result table for each of the ten BRD measures. Where require
 
 Detailed row counts, available and missing values, input requirements, assumptions and known limitations are documented in:
 
-`Task 4/task4_measure_checklist.md`
+`Week 4/task 4/task4_measure_checklist.md`
 ---
 
 **End of Document**
