@@ -14,3 +14,11 @@ It preserves the monthly source files, profiles all observed date formats and
 missing values, standardizes supported quantities, flags duplicates and
 suspicious records, writes clean/quarantine CSVs, and rebuilds the DuckDB
 database reproducibly.
+
+## Week 4 — Task 3 and v1.0.0 release
+
+Task 3 contains the clean-machine rebuild package, Dockerfile, GitHub Actions
+workflow, and release note: [`Week 4/task 3`](Week%204/task%203/README.md).
+
+- [Release note v1.0.0](Week%204/task%203/release_note.md)
+- [Project design document](design.md)
