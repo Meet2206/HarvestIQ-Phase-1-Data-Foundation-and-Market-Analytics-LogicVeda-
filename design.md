@@ -1048,6 +1048,40 @@ Phase 1 will be considered ready for delivery when:
 
 **Comments / requested changes:** Pending
 
+## 17. Task 4 – Measure Definitions and SQL Mapping
+
+### 17.1 Purpose
+
+Task 4 maps all ten BRD measures to their corresponding result tables. The SQL implementation is maintained in `Task 4/task4_measure_results.sql`.
+
+### 17.2 Measure Definitions and Result Tables
+
+| BRD Measure | Definition / Calculation | Result Table |
+|---|---|---|
+| Gross Quantity (kg) | Convert original transaction quantity into kilograms using approved unit conversions. Crate conversion requires confirmed crate weight. | `gross_quantity_result` |
+| Rejected Quantity (kg) | Calculate rejected quantity using the confirmed rejection basis and applicable gross quantity. | `rejected_quantity_result` |
+| Saleable Quantity (kg) | Gross quantity minus rejected quantity. | `saleable_quantity_result` |
+| Rejection Rate (%) | Rejected quantity divided by gross quantity × 100. | `rejection_rate_result` |
+| Payment Delay (days) | Payment Date minus Due Date. Due Date is currently unavailable. | `payment_delay_result` |
+| Price Gap | Modern Trade transaction price minus Kolar APMC maximum price, subject to compatible units and categories. | `price_gap_result` |
+| Freight per Saleable kg | Freight cost divided by saleable quantity in kg. | `freight_per_saleable_kg_result` |
+| Rejection-Adjusted Margin | Sales proceeds minus procurement cost, freight and other approved costs; margin per kg uses saleable quantity. | `rejection_adjusted_margin_result` |
+| Brand Standardisation | Preserve the raw brand and map it to an approved standard brand name. | `brand_standardisation_result` |
+| Mixed-Grade Truck Allocation | Allocate truck quantity to each grade using its share of total purchase quantity for the same date and collection point. | `mixed_grade_truck_allocation_result` |
+
+### 17.3 SQL Implementation
+
+**SQL filename:** `Task 4/task4_measure_results.sql`
+
+**Output database:** `harvestiq_task4_results.duckdb`
+
+The SQL creates one result table for each of the ten BRD measures. Where required business inputs are unavailable or business rules remain unconfirmed, values are retained as NULL and the result status records the limitation. No unsupported assumptions or zero-filled calculations are applied.
+
+### 17.4 Validation Reference
+
+Detailed row counts, available and missing values, input requirements, assumptions and known limitations are documented in:
+
+`Task 4/task4_measure_checklist.md`
 ---
 
 **End of Document**
